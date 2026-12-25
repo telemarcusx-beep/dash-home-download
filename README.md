@@ -12,3 +12,7 @@ The installer is not code-signed yet, so Windows SmartScreen may show "Windows p
 Click **More info**, then **Run anyway**.
 
 © Radler Publishing & Media LLC
+
+## Third-party licenses (FFmpeg)
+
+The Dash Home installer includes FFmpeg and FFprobe 6.1.1 (build 6.1.1-essentials_build-www.gyan.dev), which are licensed under the GNU General Public License version 3 or later. See [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md) for the attribution, build configuration, corresponding source code links and written source offer, and [COPYING-GPLv3.txt](COPYING-GPLv3.txt) for the full GPL version 3 license text.
